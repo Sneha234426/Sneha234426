@@ -27,8 +27,7 @@ I enjoy building practical software solutions, solving problems with code, and e
 
 ### 📫 Connect With Me
 
-* 💼 LinkedIn
-* 📧 Email
-* 🐙 GitHub
+* 📧 wetalsneha764@gmail.com
+* 🐙 https://github.com/Sneha234426
 
 > *Keep learning. Keep building. Keep getting better.*
