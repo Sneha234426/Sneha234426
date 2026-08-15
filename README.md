@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Lekha 👋
 
-<!--
-**Sneha234426/Sneha234426** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 **Software Engineer | Computer Engineering Graduate**
 
-Here are some ideas to get you started:
+I enjoy building practical software solutions, solving problems with code, and exploring **AI/ML**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack
+
+* **Languages:** Python, Java, SQL
+* **AI/ML:** Machine Learning, NLP, Generative AI
+* **Libraries:** Pandas, NumPy, Scikit-learn
+* **Tools:** Git, GitHub, VS Code, Excel
+* **Other:** Linux, HTML, CSS
+
+### 🚀 What I'm Working On
+
+* Strengthening my **DSA and problem-solving skills**
+* Building projects with **Python and Machine Learning**
+* Improving my **Java and software development skills**
+* Exploring **AI and Generative AI**
+
+### 📌 Projects
+
+🔹 **Electricity Theft Detection System** — Anomaly detection approach for identifying unusual electricity consumption patterns.
+
+🔹 **Sentiment Analysis** — Machine learning/NLP project for analyzing sentiment in text.
+
+### 📫 Connect With Me
+
+* 💼 LinkedIn
+* 📧 Email
+* 🐙 GitHub
+
+> *Keep learning. Keep building. Keep getting better.*
