@@ -1,4 +1,4 @@
-# Hi, I'm Lekha 👋
+# Hi, I'm Sneha Wetal 👋
 
 💻 **Software Engineer | Computer Engineering Graduate**
 
